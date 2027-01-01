@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1130 550" width="1130" height="550" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>LinkHand Index · CAD 三个行程位置</title>
+<rect width="1130" height="550" rx="14" fill="#f1f5f8"/>
+<rect x="12" y="12" width="210" height="473" fill="white" rx="10"/>
+<text x="30" y="45" text-anchor="start" font-size="21" fill="#18354d" font-weight="600">伸直</text>
+<text x="204" y="45" text-anchor="end" font-size="20" fill="#32557C" font-weight="600">0 mm</text>
+<text x="30" y="465" text-anchor="start" font-size="15" fill="#456583" font-weight="400">MCP  0.00°</text>
+<text x="204" y="465" text-anchor="end" font-size="15" fill="#456583" font-weight="400">PIP  0.00°</text>
+<g transform="translate(120 361) scale(3.27)" fill-rule="evenodd" stroke-linejoin="round">
+<defs><path id="f0_5" d="M4.219 1.724L2.219 16.086A2.0 2.0 0 0 0 6.181 16.637L8.181 2.276A2.0 2.0 0 0 0 4.219 1.724ZM6.352 0.911A1.1 1.1 0 0 1 6.048 3.089A1.1 1.1 0 0 1 6.352 0.911ZM4.352 15.272A1.1 1.1 0 0 1 4.048 17.451A1.1 1.1 0 0 1 4.352 15.272Z"/></defs>
+<use xlink:href="#f0_5" x="1.84" y="1.24" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f0_5" x="1.62" y="1.09" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f0_5" x="1.40" y="0.95" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f0_5" x="1.18" y="0.80" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f0_5" x="0.97" y="0.65" fill="#D46724" stroke="#93400F" stroke-width="0.14"/>
+<defs><path id="f0_2" d="M-3.600 0.000A3.6 3.6 0 0 0 1.505 3.270L5.386 4.522A2.65 2.65 0 0 0 7.014 -0.522L3.600 -1.623L3.600 -40.000A3.6 3.6 0 0 0 -3.600 -40.000L-3.600 -0.000ZM7.300 2.000A1.1 1.1 0 0 1 5.100 2.000A1.1 1.1 0 0 1 7.300 2.000ZM1.100 -40.000A1.1 1.1 0 0 1 -1.100 -40.000A1.1 1.1 0 0 1 1.100 -40.000ZM-1.550 -7.000L-1.550 -33.000A1.55 1.55 0 0 1 1.550 -33.000L1.550 -7.000A1.55 1.55 0 0 1 -1.550 -7.000ZM1.100 -0.000A1.1 1.1 0 0 1 -1.100 0.000A1.1 1.1 0 0 1 1.100 -0.000Z"/></defs>
+<use xlink:href="#f0_2" x="0.78" y="0.53" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f0_2" x="0.39" y="0.26" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f0_2" x="0.00" y="0.00" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f0_2" x="-0.39" y="-0.26" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f0_2" x="-0.78" y="-0.53" fill="#087F83" stroke="#065257" stroke-width="0.14"/>
+<defs><path id="f0_1" d="M1.800 15.361L1.800 17.361A2.4 2.4 0 0 0 6.600 17.361L6.600 15.361A2.4 2.4 0 0 0 1.800 15.361ZM5.300 16.361A1.1 1.1 0 0 1 3.100 16.361A1.1 1.1 0 0 1 5.300 16.361Z"/></defs>
+<use xlink:href="#f0_1" x="0.78" y="0.53" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f0_1" x="0.39" y="0.26" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f0_1" x="-0.00" y="-0.00" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f0_1" x="-0.39" y="-0.26" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f0_1" x="-0.78" y="-0.53" fill="#F29338" stroke="#BD631F" stroke-width="0.14"/>
+<defs><path id="f0_10" d="M7.200 2.000A1.0 1.0 0 0 1 5.200 2.000A1.0 1.0 0 0 1 7.200 2.000Z"/></defs>
+<use xlink:href="#f0_10" x="-0.87" y="-0.59" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f0_3" d="M3.450 -40.000L3.450 -65.000A3.45 3.45 0 0 0 3.333 -65.893L-2.102 -86.177A3.45 3.45 0 0 0 -8.767 -84.392L-3.450 -64.546L-3.450 -44.416A2.55 2.55 0 0 0 -5.428 -39.719L-3.184 -38.672A3.45 3.45 0 0 0 3.450 -40.000ZM-1.350 -46.000L-1.350 -61.000A1.35 1.35 0 0 1 1.350 -61.000L1.350 -46.000A1.35 1.35 0 0 1 -1.350 -46.000ZM1.100 -40.000A1.1 1.1 0 0 1 -1.100 -40.000A1.1 1.1 0 0 1 1.100 -40.000ZM-2.348 -68.936L-5.337 -80.093A1.25 1.25 0 0 1 -2.923 -80.740L0.067 -69.583A1.25 1.25 0 0 1 -2.348 -68.936ZM-3.250 -42.030A1.1 1.1 0 0 1 -5.450 -42.030A1.1 1.1 0 0 1 -3.250 -42.030Z"/></defs>
+<use xlink:href="#f0_3" x="-0.97" y="-0.65" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f0_3" x="-1.25" y="-0.84" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f0_3" x="-1.54" y="-1.04" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f0_3" x="-1.83" y="-1.23" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f0_3" x="-2.12" y="-1.43" fill="#1A9998" stroke="#126365" stroke-width="0.14"/>
+<defs><path id="f0_7" d="M1.000 -40.000A1.0 1.0 0 0 1 -1.000 -40.000A1.0 1.0 0 0 1 1.000 -40.000Z"/></defs>
+<use xlink:href="#f0_7" x="-2.25" y="-1.52" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f0_0" d="M-0.901 -3.123A3.25 3.25 0 0 0 0.901 3.123L1.776 2.870L1.004 18.200A3.2 3.2 0 0 0 7.396 18.522L8.367 -0.772A3.25 3.25 0 0 0 4.299 -4.623L-0.901 -3.123ZM6.300 -1.500A1.1 1.1 0 0 1 4.100 -1.500A1.1 1.1 0 0 1 6.300 -1.500ZM3.100 16.361L3.100 8.948A1.1 1.1 0 0 1 5.300 8.948L5.300 16.361A1.1 1.1 0 0 1 3.100 16.361ZM1.100 -0.000A1.1 1.1 0 0 1 -1.100 0.000A1.1 1.1 0 0 1 1.100 -0.000Z"/></defs>
+<use xlink:href="#f0_0" x="-1.61" y="-1.08" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f0_0" x="-1.84" y="-1.24" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f0_0" x="-2.07" y="-1.40" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f0_0" x="-2.30" y="-1.55" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f0_0" x="-2.53" y="-1.71" fill="#354A61" stroke="#182C3B" stroke-width="0.14"/>
+<defs><path id="f0_6" d="M1.000 -0.000A1.0 1.0 0 0 1 -1.000 -0.000A1.0 1.0 0 0 1 1.000 0.000Z"/></defs>
+<use xlink:href="#f0_6" x="-2.62" y="-1.77" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f0_11" d="M5.200 16.361A1.0 1.0 0 0 1 3.200 16.361A1.0 1.0 0 0 1 5.200 16.361Z"/></defs>
+<use xlink:href="#f0_11" x="-2.62" y="-1.77" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f0_4" d="M-6.345 -41.560L3.205 -1.030A2.05 2.05 0 0 0 7.195 -1.970L-2.355 -42.500A2.05 2.05 0 0 0 -6.345 -41.560ZM-4.602 -43.101A1.1 1.1 0 0 1 -4.098 -40.959A1.1 1.1 0 0 1 -4.602 -43.101ZM4.948 -2.571A1.1 1.1 0 0 1 5.452 -0.429A1.1 1.1 0 0 1 4.948 -2.571Z"/></defs>
+<use xlink:href="#f0_4" x="-2.76" y="-1.86" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f0_4" x="-2.94" y="-1.98" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f0_4" x="-3.13" y="-2.11" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f0_4" x="-3.31" y="-2.23" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f0_4" x="-3.50" y="-2.36" fill="#4666AC" stroke="#213D78" stroke-width="0.14"/>
+<defs><path id="f0_8" d="M6.200 -1.500A1.0 1.0 0 0 1 4.200 -1.500A1.0 1.0 0 0 1 6.200 -1.500Z"/></defs>
+<use xlink:href="#f0_8" x="-3.63" y="-2.45" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f0_9" d="M-3.350 -42.030A1.0 1.0 0 0 1 -5.350 -42.030A1.0 1.0 0 0 1 -3.350 -42.030Z"/></defs>
+<use xlink:href="#f0_9" x="-3.63" y="-2.45" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+</g>
+<rect x="234" y="12" width="454" height="473" fill="white" rx="10"/>
+<text x="252" y="45" text-anchor="start" font-size="21" fill="#18354d" font-weight="600">弯曲</text>
+<text x="670" y="45" text-anchor="end" font-size="20" fill="#32557C" font-weight="600">4 mm</text>
+<text x="252" y="465" text-anchor="start" font-size="15" fill="#456583" font-weight="400">MCP  35.76°</text>
+<text x="670" y="465" text-anchor="end" font-size="15" fill="#456583" font-weight="400">PIP  41.09°</text>
+<g transform="translate(607 312) scale(4.72)" fill-rule="evenodd" stroke-linejoin="round">
+<defs><path id="f1_5" d="M4.219 -2.276L2.219 12.086A2.0 2.0 0 0 0 6.181 12.637L8.181 -1.724A2.0 2.0 0 0 0 4.219 -2.276ZM6.352 -3.089A1.1 1.1 0 0 1 6.048 -0.911A1.1 1.1 0 0 1 6.352 -3.089ZM4.352 11.272A1.1 1.1 0 0 1 4.048 13.451A1.1 1.1 0 0 1 4.352 11.272Z"/></defs>
+<use xlink:href="#f1_5" x="1.84" y="1.24" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f1_5" x="1.62" y="1.09" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f1_5" x="1.40" y="0.95" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f1_5" x="1.18" y="0.80" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f1_5" x="0.97" y="0.65" fill="#D46724" stroke="#93400F" stroke-width="0.14"/>
+<defs><path id="f1_2" d="M-2.921 2.104A3.6 3.6 0 0 0 3.133 1.774L7.014 0.522A2.65 2.65 0 0 0 5.386 -4.522L1.973 -3.421L-20.453 -34.564A3.6 3.6 0 0 0 -26.296 -30.356L-2.921 2.104ZM7.093 -2.643A1.1 1.1 0 0 1 5.307 -1.357A1.1 1.1 0 0 1 7.093 -2.643ZM-22.482 -33.103A1.1 1.1 0 0 1 -24.267 -31.817A1.1 1.1 0 0 1 -22.482 -33.103ZM-5.348 -4.775L-20.542 -25.874A1.55 1.55 0 0 1 -18.026 -27.685L-2.833 -6.586A1.55 1.55 0 0 1 -5.348 -4.775ZM0.893 -0.643A1.1 1.1 0 0 1 -0.893 0.643A1.1 1.1 0 0 1 0.893 -0.643Z"/></defs>
+<use xlink:href="#f1_2" x="0.78" y="0.53" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f1_2" x="0.39" y="0.26" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f1_2" x="0.00" y="0.00" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f1_2" x="-0.39" y="-0.26" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f1_2" x="-0.78" y="-0.53" fill="#087F83" stroke="#065257" stroke-width="0.14"/>
+<defs><path id="f1_1" d="M1.800 11.361L1.800 13.361A2.4 2.4 0 0 0 6.600 13.361L6.600 11.361A2.4 2.4 0 0 0 1.800 11.361ZM5.300 12.361A1.1 1.1 0 0 1 3.100 12.361A1.1 1.1 0 0 1 5.300 12.361Z"/></defs>
+<use xlink:href="#f1_1" x="0.78" y="0.53" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f1_1" x="0.39" y="0.26" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f1_1" x="-0.00" y="-0.00" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f1_1" x="-0.39" y="-0.26" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f1_1" x="-0.78" y="-0.53" fill="#F29338" stroke="#BD631F" stroke-width="0.14"/>
+<defs><path id="f1_10" d="M7.200 -2.000A1.0 1.0 0 0 1 5.200 -2.000A1.0 1.0 0 0 1 7.200 -2.000Z"/></defs>
+<use xlink:href="#f1_10" x="-0.87" y="-0.59" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f1_3" d="M-22.589 -35.819L-46.933 -41.508A3.45 3.45 0 0 0 -47.830 -41.596L-68.819 -40.919A3.45 3.45 0 0 0 -68.596 -34.023L-48.061 -34.685L-28.459 -30.105A2.55 2.55 0 0 0 -24.336 -27.110L-22.805 -29.057A3.45 3.45 0 0 0 -22.589 -35.819ZM-29.524 -32.511L-44.131 -35.923A1.35 1.35 0 0 1 -43.516 -38.553L-28.910 -35.140A1.35 1.35 0 0 1 -29.524 -32.511ZM-23.124 -33.531A1.1 1.1 0 0 1 -23.624 -31.389A1.1 1.1 0 0 1 -23.124 -33.531ZM-52.086 -36.757L-63.630 -36.384A1.25 1.25 0 0 1 -63.710 -38.883L-52.166 -39.255A1.25 1.25 0 0 1 -52.086 -36.757ZM-26.090 -29.757A1.1 1.1 0 0 1 -26.591 -27.615A1.1 1.1 0 0 1 -26.090 -29.757Z"/></defs>
+<use xlink:href="#f1_3" x="-0.97" y="-0.65" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f1_3" x="-1.25" y="-0.84" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f1_3" x="-1.54" y="-1.04" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f1_3" x="-1.83" y="-1.23" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f1_3" x="-2.12" y="-1.43" fill="#1A9998" stroke="#126365" stroke-width="0.14"/>
+<defs><path id="f1_7" d="M-22.374 -32.460A1.0 1.0 0 0 1 -24.374 -32.460A1.0 1.0 0 0 1 -22.374 -32.460Z"/></defs>
+<use xlink:href="#f1_7" x="-2.25" y="-1.52" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f1_0" d="M-0.901 -3.123A3.25 3.25 0 0 0 0.901 3.123L1.776 2.870L1.004 18.200A3.2 3.2 0 0 0 7.396 18.522L8.367 -0.772A3.25 3.25 0 0 0 4.299 -4.623L-0.901 -3.123ZM6.300 -1.500A1.1 1.1 0 0 1 4.100 -1.500A1.1 1.1 0 0 1 6.300 -1.500ZM3.100 16.361L3.100 8.948A1.1 1.1 0 0 1 5.300 8.948L5.300 16.361A1.1 1.1 0 0 1 3.100 16.361ZM1.100 -0.000A1.1 1.1 0 0 1 -1.100 0.000A1.1 1.1 0 0 1 1.100 -0.000Z"/></defs>
+<use xlink:href="#f1_0" x="-1.61" y="-1.08" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f1_0" x="-1.84" y="-1.24" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f1_0" x="-2.07" y="-1.40" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f1_0" x="-2.30" y="-1.55" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f1_0" x="-2.53" y="-1.71" fill="#354A61" stroke="#182C3B" stroke-width="0.14"/>
+<defs><path id="f1_6" d="M1.000 -0.000A1.0 1.0 0 0 1 -1.000 -0.000A1.0 1.0 0 0 1 1.000 0.000Z"/></defs>
+<use xlink:href="#f1_6" x="-2.62" y="-1.77" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f1_11" d="M5.200 12.361A1.0 1.0 0 0 1 3.200 12.361A1.0 1.0 0 0 1 5.200 12.361Z"/></defs>
+<use xlink:href="#f1_11" x="-2.62" y="-1.77" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f1_4" d="M-27.679 -27.133L3.862 0.053A2.05 2.05 0 0 0 6.538 -3.053L-25.002 -30.239A2.05 2.05 0 0 0 -27.679 -27.133ZM-27.174 -29.404A1.1 1.1 0 0 1 -25.507 -27.968A1.1 1.1 0 0 1 -27.174 -29.404ZM4.367 -2.218A1.1 1.1 0 0 1 6.033 -0.782A1.1 1.1 0 0 1 4.367 -2.218Z"/></defs>
+<use xlink:href="#f1_4" x="-2.76" y="-1.86" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f1_4" x="-2.94" y="-1.98" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f1_4" x="-3.13" y="-2.11" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f1_4" x="-3.31" y="-2.23" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f1_4" x="-3.50" y="-2.36" fill="#4666AC" stroke="#213D78" stroke-width="0.14"/>
+<defs><path id="f1_8" d="M6.200 -1.500A1.0 1.0 0 0 1 4.200 -1.500A1.0 1.0 0 0 1 6.200 -1.500Z"/></defs>
+<use xlink:href="#f1_8" x="-3.63" y="-2.45" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f1_9" d="M-25.341 -28.686A1.0 1.0 0 0 1 -27.341 -28.686A1.0 1.0 0 0 1 -25.341 -28.686Z"/></defs>
+<use xlink:href="#f1_9" x="-3.63" y="-2.45" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+</g>
+<rect x="700" y="12" width="418" height="473" fill="white" rx="10"/>
+<text x="718" y="45" text-anchor="start" font-size="21" fill="#18354d" font-weight="600">模型终点</text>
+<text x="1100" y="45" text-anchor="end" font-size="20" fill="#32557C" font-weight="600">7.4133 mm</text>
+<text x="718" y="465" text-anchor="start" font-size="15" fill="#456583" font-weight="400">MCP  76.00°</text>
+<text x="1100" y="465" text-anchor="end" font-size="15" fill="#456583" font-weight="400">PIP  71.48°</text>
+<g transform="translate(1052 229) scale(4.85)" fill-rule="evenodd" stroke-linejoin="round">
+<defs><path id="f2_5" d="M1.443 -5.427L2.203 9.053A2.0 2.0 0 0 0 6.197 8.843L5.438 -5.637A2.0 2.0 0 0 0 1.443 -5.427ZM3.383 -6.630A1.1 1.1 0 0 1 3.498 -4.433A1.1 1.1 0 0 1 3.383 -6.630ZM4.142 7.850A1.1 1.1 0 0 1 4.258 10.047A1.1 1.1 0 0 1 4.142 7.850Z"/></defs>
+<use xlink:href="#f2_5" x="1.84" y="1.24" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f2_5" x="1.62" y="1.09" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f2_5" x="1.40" y="0.95" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f2_5" x="1.18" y="0.80" fill="#93400F" stroke="#93400F" stroke-width="0.32"/>
+<use xlink:href="#f2_5" x="0.97" y="0.65" fill="#D46724" stroke="#93400F" stroke-width="0.14"/>
+<defs><path id="f2_2" d="M-0.871 3.493A3.6 3.6 0 0 0 3.537 -0.670L5.691 -4.132A2.65 2.65 0 0 0 1.190 -6.932L-0.704 -3.886L-37.941 -13.170A3.6 3.6 0 0 0 -39.683 -6.184L-0.871 3.493ZM3.707 -6.599A1.1 1.1 0 0 1 3.174 -4.465A1.1 1.1 0 0 1 3.707 -6.599ZM-38.546 -10.744A1.1 1.1 0 0 1 -39.078 -8.610A1.1 1.1 0 0 1 -38.546 -10.744ZM-7.167 -0.189L-32.395 -6.479A1.55 1.55 0 0 1 -31.645 -9.487L-6.417 -3.197A1.55 1.55 0 0 1 -7.167 -0.189ZM0.266 -1.067A1.1 1.1 0 0 1 -0.266 1.067A1.1 1.1 0 0 1 0.266 -1.067Z"/></defs>
+<use xlink:href="#f2_2" x="0.78" y="0.53" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f2_2" x="0.39" y="0.26" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f2_2" x="0.00" y="0.00" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f2_2" x="-0.39" y="-0.26" fill="#065257" stroke="#065257" stroke-width="0.32"/>
+<use xlink:href="#f2_2" x="-0.78" y="-0.53" fill="#087F83" stroke="#065257" stroke-width="0.14"/>
+<defs><path id="f2_1" d="M1.800 7.948L1.800 9.948A2.4 2.4 0 0 0 6.600 9.948L6.600 7.948A2.4 2.4 0 0 0 1.800 7.948ZM5.300 8.948A1.1 1.1 0 0 1 3.100 8.948A1.1 1.1 0 0 1 5.300 8.948Z"/></defs>
+<use xlink:href="#f2_1" x="0.78" y="0.53" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f2_1" x="0.39" y="0.26" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f2_1" x="-0.00" y="-0.00" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f2_1" x="-0.39" y="-0.26" fill="#BD631F" stroke="#BD631F" stroke-width="0.32"/>
+<use xlink:href="#f2_1" x="-0.78" y="-0.53" fill="#F29338" stroke="#BD631F" stroke-width="0.14"/>
+<defs><path id="f2_10" d="M4.441 -5.532A1.0 1.0 0 0 1 2.441 -5.532A1.0 1.0 0 0 1 4.441 -5.532Z"/></defs>
+<use xlink:href="#f2_10" x="-0.87" y="-0.59" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f2_3" d="M-41.721 -11.531L-55.160 9.549A3.45 3.45 0 0 0 -55.541 10.365L-61.861 30.392A3.45 3.45 0 0 0 -55.281 32.468L-49.097 12.875L-38.276 -4.099A2.55 2.55 0 0 0 -34.084 -6.996L-35.413 -9.085A3.45 3.45 0 0 0 -41.721 -11.531ZM-40.899 -3.892L-48.962 8.757A1.35 1.35 0 0 1 -51.239 7.305L-43.175 -5.343A1.35 1.35 0 0 1 -40.899 -3.892ZM-39.739 -10.268A1.1 1.1 0 0 1 -37.884 -9.086A1.1 1.1 0 0 1 -39.739 -10.268ZM-52.386 15.986L-55.862 27.000A1.25 1.25 0 0 1 -58.246 26.248L-54.770 15.233A1.25 1.25 0 0 1 -52.386 15.986ZM-37.163 -6.218A1.1 1.1 0 0 1 -35.307 -5.035A1.1 1.1 0 0 1 -37.163 -6.218Z"/></defs>
+<use xlink:href="#f2_3" x="-0.97" y="-0.65" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f2_3" x="-1.25" y="-0.84" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f2_3" x="-1.54" y="-1.04" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f2_3" x="-1.83" y="-1.23" fill="#126365" stroke="#126365" stroke-width="0.32"/>
+<use xlink:href="#f2_3" x="-2.12" y="-1.43" fill="#1A9998" stroke="#126365" stroke-width="0.14"/>
+<defs><path id="f2_7" d="M-37.812 -9.677A1.0 1.0 0 0 1 -39.812 -9.677A1.0 1.0 0 0 1 -37.812 -9.677Z"/></defs>
+<use xlink:href="#f2_7" x="-2.25" y="-1.52" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f2_0" d="M-0.901 -3.123A3.25 3.25 0 0 0 0.901 3.123L1.776 2.870L1.004 18.200A3.2 3.2 0 0 0 7.396 18.522L8.367 -0.772A3.25 3.25 0 0 0 4.299 -4.623L-0.901 -3.123ZM6.300 -1.500A1.1 1.1 0 0 1 4.100 -1.500A1.1 1.1 0 0 1 6.300 -1.500ZM3.100 16.361L3.100 8.948A1.1 1.1 0 0 1 5.300 8.948L5.300 16.361A1.1 1.1 0 0 1 3.100 16.361ZM1.100 -0.000A1.1 1.1 0 0 1 -1.100 0.000A1.1 1.1 0 0 1 1.100 -0.000Z"/></defs>
+<use xlink:href="#f2_0" x="-1.61" y="-1.08" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f2_0" x="-1.84" y="-1.24" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f2_0" x="-2.07" y="-1.40" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f2_0" x="-2.30" y="-1.55" fill="#182C3B" stroke="#182C3B" stroke-width="0.32"/>
+<use xlink:href="#f2_0" x="-2.53" y="-1.71" fill="#354A61" stroke="#182C3B" stroke-width="0.14"/>
+<defs><path id="f2_6" d="M1.000 -0.000A1.0 1.0 0 0 1 -1.000 -0.000A1.0 1.0 0 0 1 1.000 0.000Z"/></defs>
+<use xlink:href="#f2_6" x="-2.62" y="-1.77" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f2_11" d="M5.200 8.948A1.0 1.0 0 0 1 3.200 8.948A1.0 1.0 0 0 1 5.200 8.948Z"/></defs>
+<use xlink:href="#f2_11" x="-2.62" y="-1.77" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f2_4" d="M-36.438 -3.587L4.997 0.540A2.05 2.05 0 0 0 5.403 -3.540L-36.032 -7.667A2.05 2.05 0 0 0 -36.438 -3.587ZM-37.330 -5.736A1.1 1.1 0 0 1 -35.140 -5.518A1.1 1.1 0 0 1 -37.330 -5.736ZM4.105 -1.609A1.1 1.1 0 0 1 6.295 -1.391A1.1 1.1 0 0 1 4.105 -1.609Z"/></defs>
+<use xlink:href="#f2_4" x="-2.76" y="-1.86" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f2_4" x="-2.94" y="-1.98" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f2_4" x="-3.13" y="-2.11" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f2_4" x="-3.31" y="-2.23" fill="#213D78" stroke="#213D78" stroke-width="0.32"/>
+<use xlink:href="#f2_4" x="-3.50" y="-2.36" fill="#4666AC" stroke="#213D78" stroke-width="0.14"/>
+<defs><path id="f2_8" d="M6.200 -1.500A1.0 1.0 0 0 1 4.200 -1.500A1.0 1.0 0 0 1 6.200 -1.500Z"/></defs>
+<use xlink:href="#f2_8" x="-3.63" y="-2.45" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+<defs><path id="f2_9" d="M-35.235 -5.627A1.0 1.0 0 0 1 -37.235 -5.627A1.0 1.0 0 0 1 -35.235 -5.627Z"/></defs>
+<use xlink:href="#f2_9" x="-3.63" y="-2.45" fill="#D6E3EC" stroke="#73889B" stroke-width="0.14"/>
+</g>
+<rect x="32" y="510" width="20" height="12" rx="3" fill="#087F83"/>
+<text x="62" y="523" text-anchor="start" font-size="18" fill="#304E67" font-weight="500">近节与中远节</text>
+<rect x="302" y="510" width="20" height="12" rx="3" fill="#4666AC"/>
+<text x="332" y="523" text-anchor="start" font-size="18" fill="#304E67" font-weight="500">连杆 AB</text>
+<rect x="542" y="510" width="20" height="12" rx="3" fill="#D46724"/>
+<text x="572" y="523" text-anchor="start" font-size="18" fill="#304E67" font-weight="500">推杆与滑块</text>
+<rect x="796" y="510" width="20" height="12" rx="3" fill="#354A61"/>
+<text x="826" y="523" text-anchor="start" font-size="18" fill="#304E67" font-weight="500">基座</text>
+<rect x="988" y="510" width="20" height="12" rx="3" fill="#A0B4C7"/>
+<text x="1018" y="523" text-anchor="start" font-size="18" fill="#304E67" font-weight="500">销轴</text>
+</svg>
